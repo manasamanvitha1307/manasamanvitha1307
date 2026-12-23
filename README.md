@@ -1,7 +1,7 @@
 ## Hi, I'm Manasa 👋
 
 Final-year Data Management & AI MSc student at ECE Paris, focused on analytics that ends in a
-decision — not just a notebook.
+decision not just a notebook.
 
 **Working with:** SQL · Python (pandas, matplotlib) · Power BI · Excel
 **Also building:** RAG systems and applied ML projects
